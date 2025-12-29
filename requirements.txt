@@ -1,0 +1,19 @@
+# モダンGUIフレームワーク
+customtkinter
+
+# 画像処理・制御
+opencv-python
+numpy
+Pillow
+pyperclip
+
+# バーコード・2次元コード解析エンジン
+pyzbar
+pylibdmtx
+
+# バーコード・QRコード生成エンジン
+python-barcode
+qrcode[pil]
+
+# 互換性維持 (Python 3.12+ 対応)
+setuptools
